@@ -6,3 +6,5 @@ Soable is an app that aims to make reading the bible more engaging. Through the 
 1. Bible
 2. History
 3. Info
+
+Work in progress...
