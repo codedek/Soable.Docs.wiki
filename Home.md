@@ -4,9 +4,10 @@ Soable aims to make reading the bible more engaging. By placing answers to commo
  
 The normal features that you’ve come to expect from a bible app will be added gradually, although not all features because this app is very opinionated, so features like “daily devotion” and “reminder to read the bible” will not be included.
  
-If you report a bug please be patient while it is being fixed. I am the only developer and have to balance my time between my livelihood and working on this app in my spare time. I am dedicated to this app though so bugs will be fixed and new features will continue to roll out.
+If you report a bug please be patient while it is being fixed. I am the only developer and have to balance my time between my livelihood and working on the app in my spare time, however I will continue to release updates with bug fixes and new features.
  
 Feel free to contact me for any queries. Thank You for using my app.
+
 
 
 
